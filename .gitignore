@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/
+*.sqlite*
+.env*
+*.log
+coverage/
+.DS_Store
+/EXPIM-Analytics.zip
